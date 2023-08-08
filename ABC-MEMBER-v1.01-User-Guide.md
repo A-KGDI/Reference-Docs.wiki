@@ -34,7 +34,7 @@ After installation, to enter the required details, the user must sign in to the 
 To sign in to the application, perform the following steps:
 1. Open the **ABC MEMBER** application.
 2. Enter the user’s 10-digit mobile number without the country code.
-   **Note:** The mobile number entered here will be the user ID to log in to the application.
+   **Note:** The mobile number entered here will be the user ID to log in to the application.  
    ![image](https://github.com/A-KGDI/Reference-Docs/assets/141738963/59a38d7b-7cd9-4f4c-8dae-cb5361da9fa6)
 3. Click **NEXT >**.
 4. The application navigates the user to the next page. Enter the OTP received on the registered number to continue.
