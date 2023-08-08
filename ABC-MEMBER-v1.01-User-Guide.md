@@ -48,7 +48,7 @@ The **Add Member** option on the home screen allows the user to add a new member
    ![image](https://github.com/A-KGDI/Reference-Docs/assets/141738963/2db8c5c7-eb2f-4b19-bdf2-829a06531152)
    The **Add New Member** pop-up appears.  
    ![image](https://github.com/A-KGDI/Reference-Docs/assets/141738963/495970a1-f66c-4530-9d60-5679b63965e7)
-2. Enter the required details. For more information, see Add New Member Pop-up Fields in the appendix.
+2. Enter the required details. For more information, see [Add New Member Pop-up Fields](https://github.com/A-KGDI/Reference-Docs/wiki/ABC-MEMBER-v1.01-User-Guide#add-new-member-pop-up-fields) in the appendix.
 3. Click **Save** to save the details added. A success message appears on the screen.
 4. Click **Request Membership** that appears after the success message to send the details to the society for approval.
 
