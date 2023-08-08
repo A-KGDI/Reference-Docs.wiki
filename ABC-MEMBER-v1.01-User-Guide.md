@@ -45,7 +45,7 @@ To sign in to the application, perform the following steps:
 # To Add Member
 The **Add Member** option on the home screen allows the user to add a new member to the society. To add a new member, perform the following steps:
 1. Click **+Add New** from the home screen.  
-   ![image](https://github.com/A-KGDI/Reference-Docs/assets/141738963/2db8c5c7-eb2f-4b19-bdf2-829a06531152)
+   ![image](https://github.com/A-KGDI/Reference-Docs/assets/141738963/2db8c5c7-eb2f-4b19-bdf2-829a06531152)  
    The **Add New Member** pop-up appears.  
    ![image](https://github.com/A-KGDI/Reference-Docs/assets/141738963/495970a1-f66c-4530-9d60-5679b63965e7)
 2. Enter the required details. For more information, see [Add New Member Pop-up Fields](https://github.com/A-KGDI/Reference-Docs/wiki/ABC-MEMBER-v1.01-User-Guide#add-new-member-pop-up-fields) in the appendix.
